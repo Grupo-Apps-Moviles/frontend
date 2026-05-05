@@ -35,7 +35,8 @@ export default {
       this.isAuthenticated = true;
       this.$router.push('/rutas');
     }
-  },
+  }
+  // Desarrollado por grupo de VS
 }
 </script>
 
